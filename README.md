@@ -4,7 +4,7 @@
 
 🎃 Slide a little pumpkin, make a bigger pumpkin, and wake the garden one lantern at a time. **Pumpkin 2048** brings the familiar 4×4 number puzzle to a moonlit Halloween garden. Play an open-ended Classic round or a short Lantern Trial where the final position matters as much as the number.
 
-**[Play online](https://halloween-2048.crazy3d.org/)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-2048)
+**[Play online](https://crazy3d.org/midnight-pumpkin-2048)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-2048)
 
 README translations cover five languages. The **game interface currently supports English and Simplified Chinese only**.
 
@@ -84,6 +84,8 @@ npm test
 
 Tests cover merge-once behavior, unchanged moves, deterministic spawning, losses, spell costs, full trial solutions, and defensive preference/link parsing. They check rules, not physical-phone performance.
 
+Player page: [Play on Crazy3D](https://crazy3d.org/midnight-pumpkin-2048). For embedding, use the direct game URL `https://halloween-2048.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-2048.crazy3d.org/?embed=1"
   title="Pumpkin 2048"
@@ -97,10 +99,10 @@ See [EMBEDDING.md](EMBEDDING.md) for sizing, storage, input focus, and permissio
 
 ## More little Halloween adventures
 
-- **[Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Slide numbered tiles through 12 rooms with limited Moon Glides.
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-block-blast) — Fit candy shapes into an 8×8 board and complete potion orders.
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-3d) — Light a pumpkin garden with classic Lights Out logic and soul links.
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-tripeaks) — Build adjacent-rank card chains across eight rescue deals.
+- **[Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift)** · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Slide numbered tiles through 12 rooms with limited Moon Glides.
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [Source](https://github.com/AshinTop/halloween-block-blast) — Fit candy shapes into an 8×8 board and complete potion orders.
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [Source](https://github.com/AshinTop/halloween-3d) — Light a pumpkin garden with classic Lights Out logic and soul links.
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [Source](https://github.com/AshinTop/halloween-tripeaks) — Build adjacent-rank card chains across eight rescue deals.
 
 ## Credits and support
 

@@ -4,7 +4,7 @@
 
 🎃 Desliza una pequeña calabaza, crea otra mayor y despierta el jardín farol a farol. **Pumpkin 2048** lleva el conocido tablero de 4×4 a una noche de Halloween. Puedes buscar una nueva puntuación en Classic Garden o resolver una Lantern Trial, donde importa tanto el número final como la casilla en la que termina.
 
-**[Jugar ahora](https://halloween-2048.crazy3d.org/)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-2048)
+**[Jugar ahora](https://crazy3d.org/midnight-pumpkin-2048)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-2048)
 
 El README está disponible en cinco idiomas. La **interfaz del juego solo ofrece inglés y chino simplificado**.
 
@@ -84,6 +84,8 @@ npm test
 
 Las pruebas verifican fusiones únicas, movimientos sin efecto, generación determinista, derrotas, coste del hechizo, soluciones completas y lectura segura de enlaces y preferencias. No miden el rendimiento de teléfonos físicos.
 
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/midnight-pumpkin-2048). Para incrustar el juego, utiliza la URL directa `https://halloween-2048.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+
 ```html
 <iframe src="https://halloween-2048.crazy3d.org/?embed=1"
   title="Pumpkin 2048"
@@ -97,10 +99,10 @@ Consulta [EMBEDDING.md](EMBEDDING.md) para tamaño, almacenamiento, foco y permi
 
 ## Más pequeñas aventuras de Halloween
 
-- **[Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Desliza números por 12 habitaciones con movimientos lunares limitados.
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-block-blast) — Encaja dulces en un tablero de 8×8 y completa pedidos de pociones.
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-3d) — Enciende un jardín de calabazas con lógica Lights Out y vínculos de almas.
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-tripeaks) — Encadena cartas de valores consecutivos en ocho rescates.
+- **[Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift)** · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Desliza números por 12 habitaciones con movimientos lunares limitados.
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [Código](https://github.com/AshinTop/halloween-block-blast) — Encaja dulces en un tablero de 8×8 y completa pedidos de pociones.
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [Código](https://github.com/AshinTop/halloween-3d) — Enciende un jardín de calabazas con lógica Lights Out y vínculos de almas.
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [Código](https://github.com/AshinTop/halloween-tripeaks) — Encadena cartas de valores consecutivos en ocho rescates.
 
 ## Créditos y apoyo
 

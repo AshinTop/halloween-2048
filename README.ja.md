@@ -4,7 +4,7 @@
 
 🎃 小さなかぼちゃを滑らせて、大きなかぼちゃへ。**Pumpkin 2048** は、おなじみの 4×4 数字パズルを月夜の庭に移したゲームです。Classic Garden でスコアを伸ばす楽しみと、数字の「最後の位置」まで考える3つの Lantern Trials を遊べます。
 
-**[ブラウザーで遊ぶ](https://halloween-2048.crazy3d.org/)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-2048)
+**[ブラウザーで遊ぶ](https://crazy3d.org/midnight-pumpkin-2048)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-2048)
 
 README は5言語に対応しています。**ゲーム内の表示は現在、英語と簡体字中国語のみ**で、文書の翻訳は画面の言語を変更しません。
 
@@ -84,6 +84,8 @@ npm test
 
 テストでは、1手に1度の合成、盤面が変わらない入力、決定的な生成、行き詰まり、魔法の消費、全試練の解法、保存内容とリンクの検証を確認します。実機スマートフォンの性能測定ではありません。
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/midnight-pumpkin-2048)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-2048.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-2048.crazy3d.org/?embed=1"
   title="Pumpkin 2048"
@@ -97,10 +99,10 @@ npm test
 
 ## ほかのハロウィンゲームもどうぞ
 
-- **[Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — 限られた Moon Glide を使い、12の部屋で数字タイルを並べる。
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-block-blast) — 8×8 の盤面にお菓子を置き、魔法の注文を完成。
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-3d) — Lights Out と魂のペアのルールで、かぼちゃの庭を点灯。
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 隣り合う数字のカードをつなぎ、8つの救出問題を解く。
+- **[Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift)** · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — 限られた Moon Glide を使い、12の部屋で数字タイルを並べる。
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [ソース](https://github.com/AshinTop/halloween-block-blast) — 8×8 の盤面にお菓子を置き、魔法の注文を完成。
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [ソース](https://github.com/AshinTop/halloween-3d) — Lights Out と魂のペアのルールで、かぼちゃの庭を点灯。
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 隣り合う数字のカードをつなぎ、8つの救出問題を解く。
 
 ## 制作と応援
 

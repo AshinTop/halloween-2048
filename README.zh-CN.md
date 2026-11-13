@@ -4,7 +4,7 @@
 
 🎃 推一推小南瓜，把月光花园里的灯一盏盏点亮。**Pumpkin 2048** 保留熟悉的 4×4 数字合成玩法，再加入三道需要考虑“数字最后落在哪里”的灯笼试炼。想轻松刷分，就逛经典花园；想认真想几步，就打开一份短小的谜题。
 
-**[立即试玩](https://halloween-2048.crazy3d.org/)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-2048)
+**[立即试玩](https://crazy3d.org/midnight-pumpkin-2048)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-2048)
 
 README 提供五种语言版本。**游戏界面目前仅支持英语和简体中文**；文档翻译不代表新增了对应界面语言。
 
@@ -84,6 +84,8 @@ npm test
 
 内置检查覆盖单步只合并一次、无变化移动、确定性生成、失败判断、法术成本、三关完整解法，以及损坏存档和链接参数的安全解析。它们不等同于真实手机性能测试。
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/midnight-pumpkin-2048)。嵌入时使用游戏直连地址 `https://halloween-2048.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-2048.crazy3d.org/?embed=1"
   title="Pumpkin 2048"
@@ -97,10 +99,10 @@ npm test
 
 ## 继续逛逛万圣节小游戏集
 
-- **[Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 滑动数字方块，利用有限的月光滑移通过 12 个房间。
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-block-blast) — 在 8×8 棋盘摆放糖果方块，完成魔药订单。
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-3d) — 用翻灯规则与灵魂连线点亮南瓜花园。
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-tripeaks) — 串连相邻点数纸牌，挑战八个营救牌局。
+- **[Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift)** · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 滑动数字方块，利用有限的月光滑移通过 12 个房间。
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [源码](https://github.com/AshinTop/halloween-block-blast) — 在 8×8 棋盘摆放糖果方块，完成魔药订单。
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [源码](https://github.com/AshinTop/halloween-3d) — 用翻灯规则与灵魂连线点亮南瓜花园。
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [源码](https://github.com/AshinTop/halloween-tripeaks) — 串连相邻点数纸牌，挑战八个营救牌局。
 
 ## 创作说明与支持
 
