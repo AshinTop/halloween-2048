@@ -40,7 +40,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 ## 記録とチャレンジの共有
 
-保存が許可されていれば、Classic の途中盤面、設定、ローカル記録を同じブラウザーに保存します。Undo の履歴はページを開いている間だけ残り、最大 **50手**です。すでに獲得した最高スコアは取り消しません。[試練1](https://halloween-2048.crazy3d.org/?trial=1)から始められ、パラメーターを 2・3 に変えると別の試練を開けます。共有内容は実際の結果とリンクで、未クリアの挑戦を勝利として表示しません。共有機能やクリップボードが使えない場合は、コピー用の文字を表示します。
+保存が許可されていれば、Classic の途中盤面、設定、ローカル記録を同じブラウザーに保存します。Undo の履歴はページを開いている間だけ残り、最大 **50手**です。すでに獲得した最高スコアは取り消しません。[試練1](https://crazy3d.org/embed/midnight-pumpkin-2048/?trial=1)から始められ、パラメーターを 2・3 に変えると別の試練を開けます。共有内容は実際の結果とリンクで、未クリアの挑戦を勝利として表示しません。共有機能やクリップボードが使えない場合は、コピー用の文字を表示します。
 
 ## 画面と紹介動画
 
@@ -48,7 +48,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 実際のゲームを小さなブラウザー iframe で撮影した画面です。小窓の配置を示すもので、実機スマートフォンの検証ではありません。
 
-[動画プレーヤーと説明文](https://halloween-2048.crazy3d.org/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
+[動画プレーヤーと説明文](https://crazy3d.org/embed/midnight-pumpkin-2048/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
 
 **24秒の無音紹介動画**は、実際のスクリーンショットと字幕を組み合わせています。連続プレイの録画や効果音の試聴ではなく、画面と遊び方の紹介です。
 
@@ -84,10 +84,10 @@ npm test
 
 テストでは、1手に1度の合成、盤面が変わらない入力、決定的な生成、行き詰まり、魔法の消費、全試練の解法、保存内容とリンクの検証を確認します。実機スマートフォンの性能測定ではありません。
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/midnight-pumpkin-2048)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-2048.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/midnight-pumpkin-2048)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1` を使用してください。
 
 ```html
-<iframe src="https://halloween-2048.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1"
   title="Pumpkin 2048"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

@@ -40,7 +40,7 @@ Keep useful equal values within reach instead of chasing every immediate merge. 
 
 ## Progress and challenge links
 
-Classic progress, preferences, and local records stay in the current browser when storage is available. Undo history lasts for the current page session and holds up to **50 moves**; it does not erase an already achieved best score. Try [Lantern Trial 1](https://halloween-2048.crazy3d.org/?trial=1), or change the number to 2 or 3. Sharing identifies the challenge and actual result; unfinished trial sharing does not claim a win. System sharing or clipboard copying falls back to visible text when unavailable.
+Classic progress, preferences, and local records stay in the current browser when storage is available. Undo history lasts for the current page session and holds up to **50 moves**; it does not erase an already achieved best score. Try [Lantern Trial 1](https://crazy3d.org/embed/midnight-pumpkin-2048/?trial=1), or change the number to 2 or 3. Sharing identifies the challenge and actual result; unfinished trial sharing does not claim a win. System sharing or clipboard copying falls back to visible text when unavailable.
 
 ## Screenshots and video
 
@@ -48,7 +48,7 @@ Classic progress, preferences, and local records stay in the current browser whe
 
 Actual game screenshot from a compact browser iframe; this demonstrates the small-window layout, not a physical-phone test.
 
-[Video player and transcript](https://halloween-2048.crazy3d.org/intro.html) · [Download the MP4](docs/media/intro.mp4)
+[Video player and transcript](https://crazy3d.org/embed/midnight-pumpkin-2048/intro.html) · [Download the MP4](docs/media/intro.mp4)
 
 The **24-second silent introduction** combines actual screenshots and captions. It is a visual tour, not continuous gameplay footage or an audio demonstration.
 
@@ -84,10 +84,10 @@ npm test
 
 Tests cover merge-once behavior, unchanged moves, deterministic spawning, losses, spell costs, full trial solutions, and defensive preference/link parsing. They check rules, not physical-phone performance.
 
-Player page: [Play on Crazy3D](https://crazy3d.org/midnight-pumpkin-2048). For embedding, use the direct game URL `https://halloween-2048.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/midnight-pumpkin-2048). For embedding, use the direct game URL `https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-2048.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1"
   title="Pumpkin 2048"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
