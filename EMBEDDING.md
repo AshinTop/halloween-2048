@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/midnight-pumpkin-2048)
-- Iframe source / iframe 地址: `https://halloween-2048.crazy3d.org/?embed=1`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -36,7 +36,7 @@ For a fixed desktop area:
 ```html
 <div style="position:relative;width:100%;height:654px;overflow:hidden">
   <iframe
-    src="https://halloween-2048.crazy3d.org/?embed=1"
+    src="https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1"
     title="Pumpkin 2048"
     style="position:absolute;inset:0;width:100%;height:100%;border:0"
     scrolling="no"

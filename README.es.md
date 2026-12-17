@@ -40,7 +40,7 @@ Deja rutas para acercar números iguales en lugar de perseguir cualquier combina
 
 ## Progreso y enlaces de desafío
 
-El progreso de Classic, las preferencias y los récords se guardan en el navegador si el almacenamiento está permitido. El historial de Deshacer conserva hasta **50 movimientos** durante la sesión de la página y no borra un récord ya conseguido. Abre la [prueba 1](https://halloween-2048.crazy3d.org/?trial=1), o cambia el parámetro a 2 o 3. Compartir envía el enlace y el resultado real; una prueba sin terminar no se presenta como una victoria. Si no hay acceso a compartir o al portapapeles, aparece texto para copiar.
+El progreso de Classic, las preferencias y los récords se guardan en el navegador si el almacenamiento está permitido. El historial de Deshacer conserva hasta **50 movimientos** durante la sesión de la página y no borra un récord ya conseguido. Abre la [prueba 1](https://crazy3d.org/embed/midnight-pumpkin-2048/?trial=1), o cambia el parámetro a 2 o 3. Compartir envía el enlace y el resultado real; una prueba sin terminar no se presenta como una victoria. Si no hay acceso a compartir o al portapapeles, aparece texto para copiar.
 
 ## Capturas y presentación en vídeo
 
@@ -48,7 +48,7 @@ El progreso de Classic, las preferencias y los récords se guardan en el navegad
 
 Captura real dentro de un iframe compacto. Muestra la distribución en una ventana pequeña, no una prueba en un teléfono físico.
 
-[Reproductor y transcripción](https://halloween-2048.crazy3d.org/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
+[Reproductor y transcripción](https://crazy3d.org/embed/midnight-pumpkin-2048/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
 
 La **presentación de 24 segundos, sin sonido**, combina capturas reales y rótulos. Es un recorrido visual, no una partida grabada de forma continua ni una muestra de audio.
 
@@ -84,10 +84,10 @@ npm test
 
 Las pruebas verifican fusiones únicas, movimientos sin efecto, generación determinista, derrotas, coste del hechizo, soluciones completas y lectura segura de enlaces y preferencias. No miden el rendimiento de teléfonos físicos.
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/midnight-pumpkin-2048). Para incrustar el juego, utiliza la URL directa `https://halloween-2048.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/midnight-pumpkin-2048). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-2048.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1"
   title="Pumpkin 2048"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

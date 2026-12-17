@@ -40,7 +40,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 ## 存档与挑战链接
 
-允许本地存储时，经典局面、偏好和本地记录会保留在当前浏览器。撤销历史只在本次页面会话中存在，最多保留 **50 步**，不会抹掉已经获得的最高分。可直接打开[灯笼试炼 1](https://halloween-2048.crazy3d.org/?trial=1)，把参数改成 2 或 3 即可进入对应关卡。分享内容包含实际结果与挑战链接；尚未通关时不会伪装成胜利。系统分享和剪贴板不可用时会显示可手动复制的文字。
+允许本地存储时，经典局面、偏好和本地记录会保留在当前浏览器。撤销历史只在本次页面会话中存在，最多保留 **50 步**，不会抹掉已经获得的最高分。可直接打开[灯笼试炼 1](https://crazy3d.org/embed/midnight-pumpkin-2048/?trial=1)，把参数改成 2 或 3 即可进入对应关卡。分享内容包含实际结果与挑战链接；尚未通关时不会伪装成胜利。系统分享和剪贴板不可用时会显示可手动复制的文字。
 
 ## 实机界面截图与视频介绍
 
@@ -48,7 +48,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 实际游戏在紧凑浏览器 iframe 中的截图，用于展示小窗口布局，不代表实体手机测试。
 
-[打开视频播放器与文字介绍](https://halloween-2048.crazy3d.org/intro.html) · [下载 MP4](docs/media/intro.mp4)
+[打开视频播放器与文字介绍](https://crazy3d.org/embed/midnight-pumpkin-2048/intro.html) · [下载 MP4](docs/media/intro.mp4)
 
 **24 秒无声介绍视频**由真实游戏截图与字幕编排而成，用于介绍画面与玩法，并非连续操作录像或音效演示。
 
@@ -84,10 +84,10 @@ npm test
 
 内置检查覆盖单步只合并一次、无变化移动、确定性生成、失败判断、法术成本、三关完整解法，以及损坏存档和链接参数的安全解析。它们不等同于真实手机性能测试。
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/midnight-pumpkin-2048)。嵌入时使用游戏直连地址 `https://halloween-2048.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/midnight-pumpkin-2048)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-2048.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/midnight-pumpkin-2048/?embed=1"
   title="Pumpkin 2048"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
